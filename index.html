@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WanderGrid - A modern blog about travel, technology, food, and lifestyle with category filtering">
+  <title>WanderGrid | Modern Blog Template with Categories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER SECTION with navigation -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="logo">
+        <a href="index.html">WanderGrid<span>.</span></a>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#" data-category="all" class="nav-link active">🏠 All Posts</a></li>
+          <li><a href="#" data-category="travel" class="nav-link">✈️ Travel</a></li>
+          <li><a href="#" data-category="technology" class="nav-link">💻 Technology</a></li>
+          <li><a href="#" data-category="food" class="nav-link">🍝 Food</a></li>
+          <li><a href="#" data-category="lifestyle" class="nav-link">🌿 Lifestyle</a></li>
+          <li><a href="#" data-category="arts" class="nav-link">🎨 Arts</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Explore. Reflect. <span class="highlight">Inspire.</span></h1>
+      <p>Stories from the road, insights from the desk, and everything in between.</p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT with article container -->
+  <main class="blog-container">
+    <div class="blog-header">
+      <h2 id="categoryTitle">Latest Stories</h2>
+      <p id="categoryDescription">Fresh articles every week — curated just for you</p>
+    </div>
+
+    <!-- SECTION container for articles -->
+    <section class="articles-grid" id="articlesGrid" aria-label="Blog posts list">
+      <!-- Articles will be dynamically loaded by JavaScript -->
+    </section>
+
+    <!-- Empty state message -->
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <h3>📭 No articles found</h3>
+      <p>Try selecting a different category to see more stories.</p>
+    </div>
+
+    <!-- NEWSLETTER SECTION -->
+    <aside class="newsletter">
+      <h3>📧 Never Miss a Story</h3>
+      <p>Subscribe to our newsletter and get the latest posts delivered straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </aside>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>WanderGrid</h4>
+        <p>Exploring the world one story at a time. Established 2020.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter">🐦 Twitter</a>
+          <a href="#" aria-label="Instagram">📷 Instagram</a>
+          <a href="#" aria-label="Facebook">📘 Facebook</a>
+          <a href="#" aria-label="Pinterest">📌 Pinterest</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 WanderGrid. All rights reserved. | Designed with ❤️ for storytellers</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
